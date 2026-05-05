@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../Arduino/RedBoard/Catraca_SensorPresenca"
+		},
+		{
+			"name": "Catraca_SensorPresenca",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
